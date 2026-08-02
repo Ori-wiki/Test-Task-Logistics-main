@@ -1,0 +1,6 @@
+.panel {
+	border: 1px solid rgba(32, 38, 45, 0.08);
+	border-radius: 8px;
+	background: var(--ant-color-bg-container);
+	box-shadow: var(--ant-box-shadow-tertiary);
+}

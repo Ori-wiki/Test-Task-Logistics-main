@@ -1,0 +1,38 @@
+.filters {
+	padding: 18px 18px 6px;
+	margin-bottom: 18px;
+	border-top: 3px solid #b75e1f;
+}
+
+.fullWidth {
+	width: 100%;
+}
+
+.priceRow {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+}
+
+.actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+	padding-bottom: 12px;
+	border-top: 1px solid rgba(32, 38, 45, 0.08);
+	padding-top: 14px;
+}
+
+@media (max-width: 640px) {
+	.filters {
+		padding: 16px 14px 4px;
+	}
+
+	.actions {
+		flex-direction: column-reverse;
+	}
+
+	.actions :global(.ant-btn) {
+		width: 100%;
+	}
+}

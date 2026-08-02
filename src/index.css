@@ -1,0 +1,72 @@
+@import 'antd/dist/reset.css';
+@import 'antd/dist/antd.css';
+
+html {
+	overflow: auto;
+}
+
+body {
+	margin: 0;
+	background: var(--ant-color-bg-layout);
+	color: var(--ant-color-text);
+	min-width: 320px;
+	background-image:
+		linear-gradient(90deg, rgba(37, 109, 99, 0.05) 1px, transparent 1px),
+		linear-gradient(180deg, rgba(32, 38, 45, 0.04) 1px, transparent 1px);
+	background-size: 28px 28px;
+}
+
+.center-wrapper {
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+	-webkit-box-shadow: 0 0 0px 1000px var(--ant-color-bg-container) inset !important;
+	-webkit-text-fill-color: var(--ant-color-text) !important;
+	transition: background-color 5000s ease-in-out 0s !important;
+}
+
+.ant-input-affix-wrapper {
+	transition: none;
+}
+
+button {
+	cursor: pointer;
+}
+
+a {
+	color: var(--ant-color-primary);
+}
+
+.ant-card {
+	border-color: rgba(32, 38, 45, 0.08);
+}
+
+h1 {
+	font-size: var(--ant-font-size-heading-1);
+}
+
+h2 {
+	font-size: var(--ant-font-size-heading-2);
+}
+
+h3 {
+	font-size: var(--ant-font-size-heading-3);
+}
+
+h4 {
+	font-size: var(--ant-font-size-heading-4);
+}
+
+h5 {
+	font-size: var(--ant-font-size-heading-5);
+}
+
+h6 {
+	font-size: var(--ant-font-size-heading-6);
+}

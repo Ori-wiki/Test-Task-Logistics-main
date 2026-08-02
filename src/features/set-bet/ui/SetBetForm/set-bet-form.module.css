@@ -1,0 +1,23 @@
+.card {
+	border-top: 4px solid #b75e1f;
+	box-shadow: var(--ant-box-shadow-tertiary);
+
+	.title {
+		margin: 0 0 12px;
+	}
+}
+
+.hints {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 6px;
+	margin-bottom: 16px;
+	padding: 12px;
+	border-radius: 6px;
+	background: #f7faf7;
+}
+
+.input {
+	width: 100%;
+	max-width: 280px;
+}
